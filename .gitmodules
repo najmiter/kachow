@@ -1,7 +1,9 @@
 [submodule "raylib-cpp"]
-	path = raylib-cpp
-	url = https://github.com/najmiter/raylib-cpp.git
-  
+	path    = raylib-cpp
+	url     = https://github.com/najmiter/raylib-cpp.git
+	shallow = true
+
 [submodule "raylib"]
-	path = raylib
-	url = https://github.com/raysan5/raylib.git
+	path    = raylib
+	url     = https://github.com/raysan5/raylib.git
+	shallow = true
